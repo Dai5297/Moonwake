@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+dist/
+*.app/
+*.dSYM/
+*.o
+*.so
+*.zip
+*.frames
+*.mp4
+*.mov
+.env
+.env.*
+*.xcuserstate
+xcuserdata/
